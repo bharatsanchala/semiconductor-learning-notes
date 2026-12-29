@@ -2,6 +2,8 @@
 
 24 topics in 19 pages, from atoms to a working chip.
 
+New: **Chip Design, Learning Notes**, 20 topics in 19 pages, from an idea to a finished chip. **[Download the PDF](https://github.com/bharatsanchala/semiconductor-learning-notes/raw/main/Chip_Design_Learning_Notes.pdf)** (about 18 MB).
+
 Scroll down to read all the pages here, or **[download the PDF](https://github.com/bharatsanchala/semiconductor-learning-notes/raw/main/Semiconductors_Learning_Notes.pdf)** (about 20 MB).
 
 Simplified illustrations, not to scale. Prepared by Bharat Sanchala for learning.
